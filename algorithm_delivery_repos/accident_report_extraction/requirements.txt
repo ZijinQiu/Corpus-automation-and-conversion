@@ -1,0 +1,10 @@
+# Python >=3.10,<3.14 is recommended for MinerU compatibility.
+openai>=1.0.0
+loguru
+docx2pdf
+python-docx
+reportlab
+pywin32; platform_system == "Windows"
+
+# Step2 depends on MinerU. Install MinerU separately, for example:
+# pip install -e <path-to-MinerU-master>
